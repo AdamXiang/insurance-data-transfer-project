@@ -233,7 +233,7 @@ The final gold table exposes the following fields, queryable directly from Power
 
 ## Acknowledgments
 
-**Data with Jay** for providing this amazing project [tutorial](https://www.youtube.com/watch?v=JCDrvXwh4BQ&t=230s) | [Linkedin](https://www.linkedin.com/in/jayachandrakadiveti/)
+* **Data with Jay** for providing this amazing project [tutorial](https://www.youtube.com/watch?v=JCDrvXwh4BQ&t=230s) | [Linkedin](https://www.linkedin.com/in/jayachandrakadiveti/)
 ---
 
 ## 📄 License
